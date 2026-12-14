@@ -1,0 +1,274 @@
+/* ==========================================================================
+   Kai Cheong Lu (Vicky): portfolio styles
+   Measurements match the original Squarespace site (kaicheonglu.com):
+   - Desktop: 100px side margins, content up to 1200px wide.
+   - 767px and narrower: galleries and the home grid drop to 2 per row.
+   - 750px and narrower ("mobile"): 20px side margins, MENU button,
+     and side-by-side columns stack.
+   ========================================================================== */
+
+/* ---------- Fonts (stored in ../fonts, so the site works in any folder) ----------
+   The original site used Adobe fonts that only work on Squarespace. These are the
+   closest free matches, under the SIL Open Font License (fonts/LICENSE-OFL.txt):
+     Julius Sans One  - site title (same font as the original)
+     Jost             - page headings (stands in for Futura PT)
+     Mulish           - captions, small text and navigation (stands in for Proxima Nova and Bree)
+   Large paragraphs use Times: the original asks for FF Meta, which never loads,
+   so visitors see the browser's default serif. */
+@font-face { font-family: 'Julius Sans One'; font-weight: 400; font-display: swap;
+  src: url('../fonts/julius-sans-one-latin-400-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Jost'; font-weight: 600; font-display: swap;
+  src: url('../fonts/jost-latin-600-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Mulish'; font-weight: 300; font-display: swap;
+  src: url('../fonts/mulish-latin-300-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Mulish'; font-weight: 400; font-display: swap;
+  src: url('../fonts/mulish-latin-400-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Mulish'; font-weight: 600; font-display: swap;
+  src: url('../fonts/mulish-latin-600-normal.woff2') format('woff2'); }
+
+:root {
+  --bg: #212121;
+  --text: #d6d6d6;          /* small text and captions */
+  --text-large: #d1d1d1;    /* large paragraphs */
+  --heading: #cccccc;
+  --title: #c6c8c6;
+  --nav: #a8a8a8;
+  --accent: #ff8c00;
+  --icon: #f5f5f5;
+  --button-bg: #272727;
+
+  --font-title: 'Julius Sans One', sans-serif;
+  --font-heading: 'Jost', 'Futura PT', Futura, sans-serif;
+  --font-body: 'Mulish', 'Proxima Nova', sans-serif;
+  --font-nav: 'Mulish', sans-serif;
+  --font-large: serif;      /* the browser's default serif, exactly what the original shows */
+
+  --max: 1200px;
+  --side: 100px;
+  --gutter: 34px;           /* space between columns, and between blocks */
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 300 15px/27px var(--font-body);
+}
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; }
+a:focus-visible, .menu-toggle-input:focus-visible + .menu-toggle { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+.skip-link { position: absolute; left: -999px; }
+.skip-link:focus { left: 16px; top: 16px; background: #000; color: #fff; padding: 8px 12px; z-index: 10; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+.page {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 0 var(--side) 110px;
+  box-sizing: content-box;
+}
+
+/* ---------- Header ---------- */
+.site-header { padding-top: 110px; }
+.header-bar { display: flex; flex-wrap: wrap; align-items: flex-start; }
+.site-title {
+  font: 400 42px/50.4px var(--font-title);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--title);
+  text-decoration: none;
+}
+.main-nav { display: flex; gap: 30px; margin-left: auto; }
+.main-nav a {
+  font: 600 13px/26px var(--font-nav);
+  letter-spacing: -.15px;     /* as wide and as heavy as the original Bree */
+  text-transform: uppercase;
+  color: var(--nav);
+  text-decoration: none;
+  padding: 12px 0;
+}
+.main-nav a:hover, .main-nav a[aria-current="page"] { color: var(--accent); }
+
+/* Phone menu: hidden on desktop. Works without JavaScript (a checkbox toggles it). */
+.menu-toggle-input, .menu-toggle, .mobile-nav { display: none; }
+
+/* ---------- Main ---------- */
+main { margin-top: 40px; padding: 50px 0 50px; }
+
+.block { margin: 0 0 var(--gutter); }
+.col > :last-child { margin-bottom: 0; }
+main > :last-child { margin-bottom: 17px; }
+main > .project-grid:last-child { margin-bottom: 30px; }
+
+/* Per-block spacing from content.json (spaceBefore / spaceAfter, with optional phone values). */
+[data-space~="sb"] { margin-top: var(--mt) !important; }
+[data-space~="sa"] { margin-bottom: var(--mb) !important; }
+
+/* Rows and columns: a 12-column grid with 34px gutters, like Squarespace. */
+.row { display: flex; margin-left: calc(var(--gutter) / -2); margin-right: calc(var(--gutter) / -2); }
+.col { flex: 0 0 auto; padding: 0 calc(var(--gutter) / 2); min-width: 0; }
+
+/* Headings */
+.heading {
+  font: 600 30px/42px var(--font-heading);
+  letter-spacing: .3px;       /* Jost + .3px is as wide as Futura PT + 1.8px */
+  text-transform: uppercase;
+  color: var(--heading);
+  text-align: center;
+  margin-top: 0;
+}
+.heading.left { text-align: left; }
+.heading.section { margin-top: 99px; clear: both; }  /* 99px above, like the original */
+
+/* Text: large paragraphs */
+.text p {
+  font: 300 24px/38.4px var(--font-large);
+  color: var(--text-large);
+  margin: 0 0 24px;
+}
+.text p:last-child { margin-bottom: 0; }
+.text.small p { font: 300 15px/27px var(--font-body); color: var(--text); letter-spacing: -.31px; }
+.text.center { text-align: center; }
+.text.right { text-align: right; }
+.text a { color: #fff; text-decoration: none; border-bottom: 1px solid rgba(255, 255, 255, .2); }
+.text a:hover { border-bottom-color: rgba(255, 255, 255, .6); }
+
+.text ul, .text ol { margin: -9px 0 24px; padding-left: 40px; }
+.text ol { margin-left: 40px; }            /* numbered lists sit 40px further in */
+.text ul:last-child, .text ol:last-child { margin-bottom: 0; }
+.text li { font: 300 24px/38.4px var(--font-large); color: var(--text-large); margin-bottom: 12px; }
+.text li:last-child { margin-bottom: 0; }
+.text ul li::marker { font-size: 15px; }   /* small bullets, like the original */
+.text li p { margin: 0; }
+
+/* Images */
+.image figure { margin: 0 auto; }
+.image img { width: 100%; }
+.image figcaption { padding-top: 18px; font: 300 12px/20.16px var(--font-body); color: var(--text); letter-spacing: -.3px; }
+.image.no-caption-space figcaption { display: none; }
+.image figcaption:not(:empty) { padding-bottom: 12px; }
+.crop { position: relative; overflow: hidden; }
+.crop img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.image.float-left { float: left; margin: 0 var(--gutter) 17px 0; }
+
+/* Galleries */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(var(--cols), minmax(0, 1fr));
+  column-gap: var(--gap, 0px);
+  row-gap: var(--row-gap, 0px);
+  align-items: start;
+}
+.gallery { padding-bottom: var(--row-gap, 0px); }  /* galleries keep their row gap after the last row too */
+.gallery .cell { padding: 0 var(--inset, 0%); }
+.gallery .cell img { width: 100%; }
+
+/* Video */
+.video { position: relative; aspect-ratio: 16 / 9; }
+.video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+
+/* Button */
+.button-wrap { text-align: center; }
+.button {
+  display: inline-block;
+  background: var(--button-bg);
+  color: #fff;
+  padding: 21px 46px;
+  font: 600 20px/37px var(--font-body);
+  letter-spacing: .57px;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+.button:hover { background: #333; }
+
+/* Home page grid */
+.project-grid {
+  list-style: none; margin: 0 0 30px; padding: 0;
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 30px;
+}
+.project-grid a { display: block; text-decoration: none; }
+.project-grid img { width: 100%; aspect-ratio: 1; object-fit: cover; }
+.project-grid span {
+  display: block; margin-top: 7px;
+  font: 300 14px/27px var(--font-body); color: var(--text); text-align: center;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;   /* one line, like the original */
+  letter-spacing: -.43px;     /* as wide as the original Proxima Nova */
+}
+.project-grid a:hover img { opacity: .85; }
+
+/* "Other portfolio pieces" thumbnails */
+.related-grid {
+  list-style: none; margin: 0; padding: 0 0 24px;
+  display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); gap: 25px 24.5px;
+}
+.related-grid img { width: 100%; aspect-ratio: 1; object-fit: cover; }
+.related-grid a:hover img { opacity: .85; }
+
+/* ---------- Footer ---------- */
+.site-footer { margin-top: 50px; display: flex; justify-content: flex-end; align-items: center; gap: 17px; height: 34px; }
+.site-footer a { display: block; width: 28px; height: 28px; color: var(--icon); }
+.site-footer svg { display: block; width: 28px; height: 28px; fill: currentColor; }
+.site-footer a:hover { opacity: .7; }
+
+/* ---------- 767px and narrower: two per row ---------- */
+@media (max-width: 767px) {
+  .project-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .gallery { grid-template-columns: repeat(var(--cols-small), minmax(0, 1fr)); }
+  .related-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 25px; }
+}
+
+/* ---------- 750px and narrower: phone layout ---------- */
+@media (max-width: 750px) {
+  .page { padding: 0 20px 20px; }
+  .site-header { padding-top: 0; }
+
+  .menu-toggle {
+    display: block;
+    padding: 15px 0;
+    font: 600 16px/20.8px var(--font-nav);
+    letter-spacing: -.15px;
+    text-transform: uppercase;
+    text-align: center;
+    color: var(--nav);
+    cursor: pointer;
+  }
+  .menu-toggle-input { display: block; position: absolute; opacity: 0; width: 1px; height: 1px; }
+  .menu-toggle-input:checked ~ .mobile-nav { display: block; }
+  .mobile-nav { padding-bottom: 15px; border-bottom: 1px solid #ddd; }
+  .mobile-nav ul { list-style: none; margin: 0; padding: 0; }
+  .mobile-nav a {
+    display: block;
+    font: 600 16px/40px var(--font-nav);
+    letter-spacing: -.15px;
+    text-transform: uppercase;
+    text-align: center;
+    text-decoration: none;
+    color: rgba(168, 168, 168, .7);
+  }
+  .mobile-nav a[aria-current="page"] { color: var(--nav); }
+
+  .header-bar { display: block; margin-top: 25px; text-align: center; }
+  .site-title { letter-spacing: normal; }
+  .main-nav { display: none; }
+
+  main { margin-top: 30px; padding-top: 67px; }
+  main > .project-grid:last-child { margin-bottom: 47px; }
+
+  .row { display: block; margin-left: 0; margin-right: 0; }
+  .row > .col { width: auto !important; margin-left: 0 !important; padding: 0; }
+  .row > .col + .col { margin-top: var(--gutter); }
+
+  .image.float-left { float: none; width: calc(100% - 17px) !important; margin: 0 0 var(--gutter); }
+  .button { font-size: 15px; line-height: 22px; padding: 21px 34px; }
+  [data-space~="sb"] { margin-top: var(--mt-m, var(--mt)) !important; }
+  [data-space~="sa"] { margin-bottom: var(--mb-m, var(--mb)) !important; }
+  [data-space~="sbm"] { margin-top: var(--mt-m) !important; }
+  [data-space~="sam"] { margin-bottom: var(--mb-m) !important; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; }
+}

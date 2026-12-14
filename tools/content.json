@@ -1,0 +1,1619 @@
+{
+  "site": {
+    "name": "Kai Cheong Lu (Vicky)",
+    "description": "Portfolio of Kai Cheong Lu (Vicky): design, animation, illustration, AR and web projects.",
+    "email": "",
+    "socials": [
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/kai-cheong-vicky-lu-a3285b16"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/Love2Create"
+      }
+    ],
+    "relatedHeading": "Other portfolio pieces:",
+    "relatedOrder": [
+      "detroit-red-wings-wallpapers",
+      "spring-training-countdown-graphics",
+      "313presents",
+      "magglio-home-run-anniversary-rotoscope-animation",
+      "countdown-social-graphics",
+      "lets-play-ball-rotoscope-animation",
+      "wheresthewingedwheel",
+      "papertigers",
+      "express-pickup-explainer-video",
+      "paper-wings",
+      "happy-holidays-animation",
+      "5050-kiosk-animation",
+      "ar-greeting-cards",
+      "ar-filters",
+      "red-wings-cupid",
+      "sketchbook",
+      "spiritofdetroit"
+    ]
+  },
+  "about": {
+    "blocks": [
+      {
+        "src": "images/1617905612929-selfportrait-01.png",
+        "alt": "Illustrated self portrait of Vicky",
+        "width": 732,
+        "height": 746,
+        "maxWidth": 732,
+        "type": "image"
+      },
+      {
+        "type": "heading",
+        "text": "Kai Cheong Lu (Vicky)",
+        "level": 1
+      },
+      {
+        "type": "row",
+        "cols": [
+          {
+            "span": 8,
+            "blocks": [
+              {
+                "type": "text",
+                "paragraphs": [
+                  "I am a lifelong learner that likes to tell stories with collaboration, imagination, and code. I have spent my career using timeless creativity and mixing it with modern technology to craft impactful experiences.",
+                  "As an immigrant, a former sign language tutor, and having a career with countless creative and technical challenges, I have had the opportunity to experience and understand the world through a wide range of perspectives.",
+                  "The countless colleagues I have had the opportunity to work with have made me who I am. They have not only taught me the tools of the trade, but they have also taught me about life. From them, I have learned, in every conflict, there’s an opportunity for a win-win, and every challenge is a chance to learn and grow.",
+                  "Below are some of the things I am most proud to have accomplished:"
+                ]
+              },
+              {
+                "type": "list",
+                "items": [
+                  "Designed and developed the first interactive game for Little Caesars Kids Game Room.",
+                  "Established the in-house video production &amp; HTML email campaign production and development capability during my time with Little Caesars Pizza Kit Fundraising Program.",
+                  "Co-created a line of interactive Augmented Reality greeting cards and the accompanying mobile app.",
+                  "Helped turn the Olympia creative department into a sought-after source for high-quality animation.",
+                  "Introduced Instagram filters into the Detroit Red Wings social media marketing capabilities."
+                ]
+              },
+              {
+                "type": "text",
+                "paragraphs": [
+                  "Feel free to reach out with a LinkedIn chat. Below is a link to my GitHub.<br><a href=\"https://github.com/Love2Create\">https://github.com/Love2Create</a>"
+                ]
+              },
+              {
+                "type": "button",
+                "label": "Let’s Talk",
+                "url": "/contact-me"
+              }
+            ],
+            "offset": 2
+          }
+        ]
+      }
+    ]
+  },
+  "contact": {
+    "blocks": [
+      {
+        "type": "row",
+        "cols": [
+          {
+            "span": 8,
+            "blocks": [
+              {
+                "type": "heading",
+                "text": "Contact Me",
+                "align": "left",
+                "level": 1,
+                "spaceAfter": 15
+              },
+              {
+                "type": "text",
+                "paragraphs": [
+                  "The best way to reach me is a LinkedIn message: <a href=\"https://www.linkedin.com/in/kai-cheong-vicky-lu-a3285b16\">linkedin.com/in/kai-cheong-vicky-lu-a3285b16</a>"
+                ],
+                "size": "small"
+              }
+            ],
+            "offset": 2
+          }
+        ]
+      }
+    ]
+  },
+  "projects": [
+    {
+      "slug": "detroit-red-wings-wallpapers",
+      "title": "Red Wings Wallpapers",
+      "heading": "Detroit Red Wings Wallpapers",
+      "thumbnail": "images/1622074420814-icons-squaredrwwallpaper-02.jpg",
+      "blocks": [
+        {
+          "type": "row",
+          "cols": [
+            {
+              "span": 4,
+              "blocks": [
+                {
+                  "src": "images/1619973284937-twitter-screenshot.jpg",
+                  "alt": "Detroit Red Wings tweet featuring the wallpapers",
+                  "width": 678,
+                  "height": 672,
+                  "type": "image"
+                }
+              ]
+            },
+            {
+              "span": 8,
+              "blocks": [
+                {
+                  "type": "gallery",
+                  "columns": 3,
+                  "inset": 0.0787,
+                  "rowGap": 0,
+                  "images": [
+                    {
+                      "src": "images/1619973789920-8244-wpw-igs-3d-lgrw-01.jpg",
+                      "alt": "3D #LGRW wallpaper 1",
+                      "width": 1080,
+                      "height": 1920
+                    },
+                    {
+                      "src": "images/1619973790171-8244-wpw-igs-3d-lgrw-02.jpg",
+                      "alt": "3D #LGRW wallpaper 2",
+                      "width": 1080,
+                      "height": 1920
+                    },
+                    {
+                      "src": "images/1619973791740-8244-wpw-igs-3d-lgrw-03.jpg",
+                      "alt": "3D #LGRW wallpaper 3",
+                      "width": 1080,
+                      "height": 1920
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "paragraphs": [
+            "Link: <a href=\"https://twitter.com/DetroitRedWings/status/1387492146060595203\">Twitter</a>"
+          ],
+          "align": "right",
+          "spaceAfter": 99
+        },
+        {
+          "type": "row",
+          "cols": [
+            {
+              "span": 3,
+              "blocks": [
+                {
+                  "src": "images/1615512007222-drw-wallpaper-twitter-screenshot.jpg",
+                  "alt": "Detroit Red Wings tweet featuring sketch wallpapers",
+                  "width": 474,
+                  "height": 777,
+                  "type": "image"
+                }
+              ]
+            },
+            {
+              "span": 9,
+              "blocks": [
+                {
+                  "type": "gallery",
+                  "columns": 3,
+                  "inset": 0.0787,
+                  "rowGap": 0,
+                  "images": [
+                    {
+                      "src": "images/1615511422850-8244-wpw-igs-sketch-gagner.jpg",
+                      "alt": "Sketch wallpaper: Gagner",
+                      "width": 1080,
+                      "height": 1920
+                    },
+                    {
+                      "src": "images/1615511423077-8244-wpw-igs-sketch-larkin.jpg",
+                      "alt": "Sketch wallpaper: Larkin",
+                      "width": 1080,
+                      "height": 1920
+                    },
+                    {
+                      "src": "images/1615511426377-8244-wpw-igs-sketch-merrill.jpg",
+                      "alt": "Sketch wallpaper: Merrill",
+                      "width": 1080,
+                      "height": 1920
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "paragraphs": [
+            "Link: <a href=\"https://twitter.com/DetroitRedWings/status/1369684995296657410\">Twitter</a>"
+          ],
+          "align": "right",
+          "spaceAfter": 99
+        },
+        {
+          "type": "row",
+          "cols": [
+            {
+              "span": 6,
+              "blocks": [
+                {
+                  "src": "images/1645761839630-screen-shot-2022-02-24-at-11-02-20-pm.png",
+                  "alt": "Detroit Red Wings tweet featuring wallpapers",
+                  "width": 1190,
+                  "height": 1082,
+                  "type": "image"
+                }
+              ]
+            },
+            {
+              "span": 3,
+              "blocks": [
+                {
+                  "src": "images/1645761873995-e2vdtkox0amluwd.jpeg",
+                  "alt": "Wallpaper",
+                  "width": 1125,
+                  "height": 2436,
+                  "type": "image"
+                }
+              ]
+            },
+            {
+              "span": 3,
+              "blocks": [
+                {
+                  "src": "images/1645761932331-e2vdtkqx0ampz-j.jpeg",
+                  "alt": "Wallpaper",
+                  "width": 1125,
+                  "height": 2436,
+                  "type": "image"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "paragraphs": [
+            "Link: <a href=\"https://twitter.com/detroitredwings/status/1397599383500300288\">Twitter</a>"
+          ],
+          "align": "right",
+          "spaceAfter": 99
+        },
+        {
+          "type": "row",
+          "cols": [
+            {
+              "span": 4,
+              "blocks": [
+                {
+                  "src": "images/1642803891291-screen-shot-2022-01-21-at-5-20-45-pm.png",
+                  "alt": "Detroit Red Wings tweet featuring player wallpapers",
+                  "width": 1196,
+                  "height": 1190,
+                  "type": "image",
+                  "captionSpace": false
+                }
+              ]
+            },
+            {
+              "span": 8,
+              "blocks": [
+                {
+                  "type": "gallery",
+                  "columns": 3,
+                  "inset": 0.0787,
+                  "rowGap": 0,
+                  "images": [
+                    {
+                      "src": "images/1642803795456-8244-wpw-11102021-igs-01-raymond.jpg",
+                      "alt": "Wallpaper: Raymond",
+                      "width": 1080,
+                      "height": 1920
+                    },
+                    {
+                      "src": "images/1642803795540-8244-wpw-11102021-igs-02-seider.jpg",
+                      "alt": "Wallpaper: Seider",
+                      "width": 1080,
+                      "height": 1920
+                    },
+                    {
+                      "src": "images/1642803799577-8244-wpw-11102021-igs-03-smith.jpg",
+                      "alt": "Wallpaper: Smith",
+                      "width": 1080,
+                      "height": 1920
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "paragraphs": [
+            "Link: <a href=\"https://twitter.com/detroitredwings/status/1458508098348494850\">Twitter</a>"
+          ],
+          "align": "right",
+          "spaceAfter": 99
+        },
+        {
+          "type": "row",
+          "cols": [
+            {
+              "span": 4,
+              "blocks": [
+                {
+                  "src": "images/1642804154358-screen-shot-2022-01-21-at-5-19-56-pm.png",
+                  "alt": "Detroit Red Wings tweet featuring legends wallpapers",
+                  "width": 1194,
+                  "height": 1166,
+                  "type": "image",
+                  "captionSpace": false
+                }
+              ]
+            },
+            {
+              "span": 8,
+              "blocks": [
+                {
+                  "type": "gallery",
+                  "columns": 3,
+                  "inset": 0.0787,
+                  "rowGap": 0,
+                  "images": [
+                    {
+                      "src": "images/1642804127736-8244-wpw-01192022-igs-bert.jpg",
+                      "alt": "Wallpaper: Bert",
+                      "width": 1080,
+                      "height": 1920
+                    },
+                    {
+                      "src": "images/1642804127779-8244-wpw-01192022-igs-lidstrom.jpg",
+                      "alt": "Wallpaper: Lidstrom",
+                      "width": 1080,
+                      "height": 1920
+                    },
+                    {
+                      "src": "images/1642804129870-8244-wpw-01192022-igs-staal.jpg",
+                      "alt": "Wallpaper: Staal",
+                      "width": 1080,
+                      "height": 1920
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "paragraphs": [
+            "Link: <a href=\"https://twitter.com/DetroitRedWings/status/1483835643599990792\">Twitter</a>"
+          ],
+          "align": "right",
+          "spaceAfter": 99
+        },
+        {
+          "type": "row",
+          "cols": [
+            {
+              "span": 6,
+              "blocks": [
+                {
+                  "src": "images/1650075110227-screen-shot-2022-04-13-at-5-56-39-pm.png",
+                  "alt": "Detroit Red Wings tweet featuring phone wallpapers",
+                  "width": 1184,
+                  "height": 1108,
+                  "type": "image"
+                }
+              ]
+            },
+            {
+              "span": 3,
+              "blocks": [
+                {
+                  "src": "images/1650075182725-8244-wpw-iphonex-04132022-noui-02.jpg",
+                  "alt": "Phone wallpaper 2",
+                  "width": 1125,
+                  "height": 2436,
+                  "type": "image"
+                }
+              ]
+            },
+            {
+              "span": 3,
+              "blocks": [
+                {
+                  "src": "images/1650075166225-8244-wpw-iphonex-04132022-noui-01.jpg",
+                  "alt": "Phone wallpaper 1",
+                  "width": 1125,
+                  "height": 2436,
+                  "type": "image"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "paragraphs": [
+            "Link: <a href=\"https://twitter.com/DetroitRedWings/status/1514264080210702338\">Twitter</a>"
+          ],
+          "align": "right",
+          "spaceAfter": 99
+        }
+      ]
+    },
+    {
+      "slug": "spring-training-countdown-graphics",
+      "title": "Spring Training Countdown Graphics",
+      "heading": "Detroit Tigers Spring Training - Countdown Graphics",
+      "thumbnail": "images/1613673442119-8285-vl-springtraining-countdowngraphics-icon.jpg",
+      "blocks": [
+        {
+          "type": "row",
+          "cols": [
+            {
+              "span": 6,
+              "blocks": [
+                {
+                  "src": "images/1613438162912-8285-vl-springtraining-countdowngraphics-1day.jpg",
+                  "alt": "1 day countdown graphic",
+                  "width": 1080,
+                  "height": 1920,
+                  "type": "image"
+                }
+              ]
+            },
+            {
+              "span": 6,
+              "blocks": [
+                {
+                  "type": "gallery",
+                  "columns": 2,
+                  "crop": 0.6667,
+                  "gap": 15,
+                  "images": [
+                    {
+                      "src": "images/1613700508815-8285-vl-springtraining-countdowngraphics-2days.jpg",
+                      "alt": "2 days countdown graphic",
+                      "width": 1080,
+                      "height": 1920
+                    },
+                    {
+                      "src": "images/1613700508460-8285-vl-springtraining-countdowngraphics-3days.jpg",
+                      "alt": "3 days countdown graphic",
+                      "width": 1080,
+                      "height": 1920
+                    },
+                    {
+                      "src": "images/1613700515157-8285-vl-springtraining-countdowngraphics-4days.jpg",
+                      "alt": "4 days countdown graphic",
+                      "width": 1080,
+                      "height": 1920
+                    },
+                    {
+                      "src": "images/1613700515475-8285-vl-springtraining-countdowngraphics-5days.jpg",
+                      "alt": "5 days countdown graphic",
+                      "width": 1080,
+                      "height": 1920
+                    }
+                  ],
+                  "rowGap": 15
+                },
+                {
+                  "type": "text",
+                  "paragraphs": [
+                    "It’s Spring Training time! The Detroit Tigers players are now down in Lakeland, FL. They are about to start their Spring Training in FIVE DAYS! Our players are ready. Are you ready?"
+                  ]
+                }
+              ]
+            }
+          ],
+          "spaceBefore": -17,
+          "spaceBeforeMobile": 34
+        }
+      ]
+    },
+    {
+      "slug": "313presents",
+      "title": "313Presents.com Website",
+      "heading": "313Presents.com",
+      "thumbnail": "images/1645833727174-313presents-icon.jpg",
+      "blocks": [
+        {
+          "src": "images/1645749987333-313-devicemockup.jpg",
+          "alt": "313Presents.com on desktop, tablet and phone",
+          "width": 1920,
+          "height": 1080,
+          "type": "image"
+        },
+        {
+          "type": "text",
+          "paragraphs": [
+            "Link: <a href=\"https://www.313presents.com\">Website</a>"
+          ],
+          "align": "right",
+          "size": "small"
+        },
+        {
+          "src": "images/1645760509255-313-phonescroll-iconset.jpg",
+          "alt": "313Presents.com mobile scroll and icon set",
+          "width": 2173,
+          "height": 1330,
+          "type": "image"
+        },
+        {
+          "type": "row",
+          "cols": [
+            {
+              "span": 6,
+              "blocks": [
+                {
+                  "type": "text",
+                  "paragraphs": [
+                    "313 Presents is Detroit’s premier live entertainment company, with multiple indoor and outdoor venues."
+                  ],
+                  "align": "center"
+                }
+              ],
+              "offset": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "magglio-home-run-anniversary-rotoscope-animation",
+      "title": "Magglio Home Run Rotoscope Animation",
+      "heading": "Magglio Home Run Anniversary Rotoscope Animation",
+      "thumbnail": "images/1603154441526-icons-animationsmaggliohomerun.jpg",
+      "blocks": [
+        {
+          "type": "video",
+          "youtubeId": "v_EPV9CHQd0"
+        },
+        {
+          "type": "row",
+          "cols": [
+            {
+              "span": 7,
+              "blocks": [
+                {
+                  "type": "gallery",
+                  "columns": 1,
+                  "crop": 1.5,
+                  "gap": 25,
+                  "single": true,
+                  "images": [
+                    {
+                      "src": "images/1603150244371-roto-maggio-2006-1920x1080-2020-thumbnails-02.jpg",
+                      "alt": "Rotoscope frame 2",
+                      "width": 1920,
+                      "height": 1080
+                    },
+                    {
+                      "src": "images/1603150243069-roto-maggio-2006-1920x1080-2020-thumbnails-03.jpg",
+                      "alt": "Rotoscope frame 3",
+                      "width": 1920,
+                      "height": 1080
+                    },
+                    {
+                      "src": "images/1603150527397-roto-maggio-2006-1920x1080-2020-thumbnails-04.jpg",
+                      "alt": "Rotoscope frame 4",
+                      "width": 1920,
+                      "height": 1080
+                    }
+                  ],
+                  "rowGap": 25
+                }
+              ]
+            },
+            {
+              "span": 5,
+              "blocks": [
+                {
+                  "src": "images/1647573273370-7078-vl-roto-magglio-2006-igs-half.gif",
+                  "alt": "Animated rotoscope loop for Instagram stories",
+                  "width": 432,
+                  "height": 768,
+                  "crop": 0.582,
+                  "captionSpace": false,
+                  "type": "image"
+                },
+                {
+                  "type": "row",
+                  "cols": [
+                    {
+                      "span": 3,
+                      "blocks": [
+                        {
+                          "type": "text",
+                          "paragraphs": [
+                            "A rotoscope animation created to celebrate this historic moment in the Detroit Tigers history.",
+                            "<br>Link: <a href=\"https://twitter.com/tigers/status/1316365879928590336\">Twitter</a>"
+                          ],
+                          "align": "center"
+                        }
+                      ],
+                      "offset": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "countdown-social-graphics",
+      "title": "Countdown Social Graphics",
+      "heading": "Countdown Social Graphics",
+      "thumbnail": "images/1590279053948-icons-square-02-countdown.jpg",
+      "blocks": [
+        {
+          "type": "row",
+          "cols": [
+            {
+              "span": 9,
+              "blocks": [
+                {
+                  "src": "images/1599261578915-countdown-mockup-all.jpg",
+                  "alt": "Season countdown graphics on phones",
+                  "width": 2443,
+                  "height": 1374,
+                  "type": "image"
+                }
+              ]
+            },
+            {
+              "span": 3,
+              "blocks": [
+                {
+                  "type": "text",
+                  "paragraphs": [
+                    "One hundred days before the hockey season starts, every hockey team posts countdown graphics on social media to get the fans excited.",
+                    "Normally, these countdown graphics follow the team’s advertising campaign look. For this season, because of timing, I was able to design something different, and I was loving every second of it."
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "cols": [
+            {
+              "span": 6,
+              "blocks": [
+                {
+                  "src": "images/1599262947909-7858-vl-seasoncountdown-100days-02.jpg",
+                  "alt": "100 days countdown graphic",
+                  "width": 1080,
+                  "height": 1080,
+                  "type": "image"
+                }
+              ]
+            },
+            {
+              "span": 6,
+              "blocks": [
+                {
+                  "src": "images/1599264111206-7858-vl-seasoncountdown-65days-1080x1080.jpg",
+                  "alt": "65 days countdown graphic",
+                  "width": 1080,
+                  "height": 1080,
+                  "type": "image"
+                }
+              ]
+            }
+          ],
+          "spaceAfter": 99
+        },
+        {
+          "type": "video",
+          "youtubeId": "heP1OFXZ5ME"
+        }
+      ]
+    },
+    {
+      "slug": "wheresthewingedwheel",
+      "title": "Where's the Winged Wheel Series",
+      "heading": "“Where’s the Winged Wheel?” Illustration Series\nSocial Media Games",
+      "thumbnail": "images/1599184907103-icons-squarewherewwseries.jpg",
+      "blocks": [
+        {
+          "type": "gallery",
+          "columns": 2,
+          "crop": 1,
+          "gap": 24,
+          "rowGap": 25,
+          "images": [
+            {
+              "src": "images/1645834629828-whereww-phonemockup.jpeg",
+              "alt": "Where’s the Winged Wheel game on a phone",
+              "width": 2500,
+              "height": 1993
+            },
+            {
+              "src": "images/1645834513741-whereww-1500x1050-lca.jpeg",
+              "alt": "Isometric illustration: Little Caesars Arena",
+              "width": 1500,
+              "height": 1050
+            },
+            {
+              "src": "images/1645834512478-whereww-1500x1050-chevyplaza.jpeg",
+              "alt": "Isometric illustration: Chevrolet Plaza",
+              "width": 1500,
+              "height": 1050
+            },
+            {
+              "src": "images/1645834513642-whereww-1500x1050-fox.jpeg",
+              "alt": "Isometric illustration: Fox Theatre",
+              "width": 1500,
+              "height": 1050
+            },
+            {
+              "src": "images/1645834512560-whereww-1500x1050-comericapark.jpeg",
+              "alt": "Isometric illustration: Comerica Park",
+              "width": 1500,
+              "height": 1050
+            },
+            {
+              "src": "images/1645834514513-whereww-1500x1050-lockerroom.jpeg",
+              "alt": "Isometric illustration: locker room",
+              "width": 1500,
+              "height": 1050
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "cols": [
+            {
+              "span": 8,
+              "blocks": [
+                {
+                  "type": "text",
+                  "paragraphs": [
+                    "Who can say no to a “Where’s Waldo?” game? It’s fun, nostalgic and memorable.<br><br>During the quarantine lock down, we wanted to connect to our fans by offering some of the all-time favorite brain teasers, such as “Spot the different” and “Word Search”. Games have proven to help people during tough times by reducing anxiety. Creating a “Where’s Waldo?” inspired game seems to be a no brainer.",
+                    "In order to have these illustrations released in a short time frame, the isometric illustration style has been chosen for three reasons:"
+                  ]
+                },
+                {
+                  "type": "list",
+                  "items": [
+                    "Illustrator actions can be used to speed up the process.",
+                    "These vector illustrations are resolution independent, meaning they can be scaled up or down without losing quality.",
+                    "Since all the elements in an isometric illustration share the same perspective, all the elements can be used in any of the illustrations in the series."
+                  ],
+                  "ordered": true
+                },
+                {
+                  "type": "text",
+                  "paragraphs": [
+                    "The partnership with Geico has added another layer of fun to these “Where’s the Winged Wheel?” games. It was fun to try to put the Geico Gecko into the scenes. I hope the fans enjoy locating both the Winged wheel and the gecko as much as me hiding them while twirling my evil mustache."
+                  ]
+                }
+              ],
+              "offset": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "papertigers",
+      "title": "Papercraft - Detroit Tigers",
+      "heading": "Paper Tigers - Papercraft",
+      "thumbnail": "images/1599101474557-icons-square-paperpaw.jpg",
+      "blocks": [
+        {
+          "src": "images/1599245215467-papertigers-lineup-1500x600.jpg",
+          "alt": "Paper Tigers papercraft lineup",
+          "width": 1500,
+          "height": 600,
+          "type": "image"
+        },
+        {
+          "type": "row",
+          "cols": [
+            {
+              "span": 8,
+              "blocks": [
+                {
+                  "type": "text",
+                  "paragraphs": [
+                    "We can’t forget the little fans from our Detroit Tigers. After creating the paper Red Wings players, the paper Tigers players are now in the works.",
+                    "To differentiate the paper Red Wings players and the paper Tigers players, a new illustration style was used to give them a different look and feel. With PAWS being a fan favorite, we know that it must be created first. After many tries, the hardest part of PAWS, his head, was simplified to be the shape it is now. The shape makes it a little more difficult to put together, but I don’t know about you, PAWS having a cubic head just doesn’t seem right to me.",
+                    "I made it no secret that I am a big kid at heart. Making PAWS is particularly fun, maybe because he is a little more challenging to be put together, maybe because his bright colors, maybe because of his charming persona, maybe all of the above.",
+                    "If you have made these paper Tigers players, please share, #paperTigers. I would love to see them. 😊"
+                  ]
+                }
+              ],
+              "offset": 2
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Player Avatars",
+          "section": true,
+          "spaceAfter": 24,
+          "spaceBeforeMobile": 34
+        },
+        {
+          "type": "text",
+          "paragraphs": [
+            "These avatars were created to help promote these paper Tigers papercraft projects."
+          ],
+          "align": "center"
+        },
+        {
+          "type": "gallery",
+          "columns": 3,
+          "crop": 1,
+          "gap": 10,
+          "rowGap": 44,
+          "images": [
+            {
+              "src": "images/1599242549690-tigersplayer-avatars-cabrera.jpg",
+              "alt": "Miguel Cabrera avatar",
+              "width": 750,
+              "height": 750
+            },
+            {
+              "src": "images/1599243745790-tigersplayer-avatars-boyd.jpg",
+              "alt": "Matthew Boyd avatar",
+              "width": 750,
+              "height": 750
+            },
+            {
+              "src": "images/1599243792397-tigersplayer-avatars-norris.jpg",
+              "alt": "Daniel Norris avatar",
+              "width": 750,
+              "height": 750
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "lets-play-ball-rotoscope-animation",
+      "title": "Let's Play Ball Rotoscope Animation",
+      "heading": "Let’s Play Ball Rotoscope Animation",
+      "thumbnail": "images/1599103705022-icons-animations-letsplayball.jpg",
+      "blocks": [
+        {
+          "type": "video",
+          "youtubeId": "mlrwAgD0Hw8"
+        },
+        {
+          "type": "row",
+          "cols": [
+            {
+              "span": 7,
+              "blocks": [
+                {
+                  "type": "gallery",
+                  "columns": 1,
+                  "crop": 1.5,
+                  "gap": 25,
+                  "single": true,
+                  "images": [
+                    {
+                      "src": "images/1599439138929-letsplayball-1920x1080-01.jpg",
+                      "alt": "Let’s Play Ball frame 1",
+                      "width": 1920,
+                      "height": 1080
+                    },
+                    {
+                      "src": "images/1599439144137-letsplayball-1920x1080-02.jpg",
+                      "alt": "Let’s Play Ball frame 2",
+                      "width": 1920,
+                      "height": 1080
+                    },
+                    {
+                      "src": "images/1599439139713-letsplayball-1920x1080-03.jpg",
+                      "alt": "Let’s Play Ball frame 3",
+                      "width": 1920,
+                      "height": 1080
+                    }
+                  ],
+                  "rowGap": 25
+                }
+              ]
+            },
+            {
+              "span": 5,
+              "blocks": [
+                {
+                  "src": "images/1647739272042-animation-letsplayball-halfsize.gif",
+                  "alt": "Animated loop from Let’s Play Ball",
+                  "width": 540,
+                  "height": 960,
+                  "type": "image"
+                },
+                {
+                  "type": "text",
+                  "paragraphs": [
+                    "This is a rotoscope animation created to promote the Let’s Play Ball message at the beginning of the baseball season for the Detroit Tigers.",
+                    "It is truly a product of great team work, from figuring out the right story to tell, finding the perfect video footage, putting together the soundtrack, to planning the animation style and execution.",
+                    "The rotoscope animation technique had intrigued me ever since I saw the movies “Waking Life” and “Scanner Darkly.” I can’t tell you how excited I was when I get the opportunity to collaborate with the Detroit Tigers’s team and the other designers from my department on this rotoscope animation."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "5050-kiosk-animation",
+      "title": "50/50 Kiosk Animations",
+      "heading": "50/50 Kiosk Animations",
+      "thumbnail": "images/1590283522602-icons-square-02-5050.jpg",
+      "blocks": [
+        {
+          "type": "video",
+          "youtubeId": "YE-QHon6qn4"
+        },
+        {
+          "type": "video",
+          "youtubeId": "j_q6He-BsbQ"
+        },
+        {
+          "type": "video",
+          "youtubeId": "VICEsp6zbaU"
+        },
+        {
+          "type": "row",
+          "cols": [
+            {
+              "span": 8,
+              "blocks": [
+                {
+                  "src": "images/1647892120797-5050.gif",
+                  "alt": "50/50 kiosk animation loop",
+                  "width": 800,
+                  "height": 529,
+                  "type": "image"
+                }
+              ]
+            },
+            {
+              "span": 4,
+              "blocks": [
+                {
+                  "type": "text",
+                  "paragraphs": [
+                    "These 50/50 Kiosk screens are prominently displayed on both the upper and lower concourse inside the Little Caesars Arena."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "express-pickup-explainer-video",
+      "title": "Express Pickup Explainer Video",
+      "heading": "The District Detroit Mobile App\nExpress Pickup Feature Explainer Video",
+      "thumbnail": "images/1599183786643-icons-animations-expresspickup.jpg",
+      "blocks": [
+        {
+          "type": "video",
+          "youtubeId": "lN8s43fmVag"
+        },
+        {
+          "src": "images/1589498551134-storyboard.jpg",
+          "alt": "Explainer video storyboard",
+          "width": 1383,
+          "height": 1080,
+          "type": "image"
+        },
+        {
+          "type": "row",
+          "cols": [
+            {
+              "span": 6,
+              "blocks": [
+                {
+                  "src": "images/1647890499307-centerhung-expresspickup.gif",
+                  "alt": "Animation playing on the arena centerhung",
+                  "width": 400,
+                  "height": 400,
+                  "crop": 1.106,
+                  "type": "image"
+                }
+              ]
+            },
+            {
+              "span": 6,
+              "blocks": [
+                {
+                  "type": "text",
+                  "paragraphs": [
+                    "Within the Little Caesars Arena, there are 45 LED displays, making these screens one of the best ways to reach our visitors.",
+                    "This animation was created to promote the Express Pickup feature on the District Detroit mobile app, to be played in the Little Caesars Arena’s centerhung, screens along the concourse and online."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "paper-wings",
+      "title": "Papercraft - Detroit Red Wings",
+      "heading": "Paper Wings - Papercraft",
+      "thumbnail": "images/1599102004783-icons-square-paperwings.jpg",
+      "blocks": [
+        {
+          "src": "images/1599357140874-paperwings-lineup-1500x600.jpg",
+          "alt": "Paper Red Wings papercraft lineup",
+          "width": 1500,
+          "height": 600,
+          "type": "image"
+        },
+        {
+          "type": "row",
+          "cols": [
+            {
+              "span": 6,
+              "blocks": [
+                {
+                  "src": "images/1645763587572-pp-larkin.jpg",
+                  "alt": "Paper Larkin papercraft template",
+                  "width": 1864,
+                  "height": 4660,
+                  "type": "image"
+                }
+              ]
+            },
+            {
+              "span": 6,
+              "blocks": [
+                {
+                  "type": "text",
+                  "paragraphs": [
+                    "During the quarantine lock down, many activities were created for our grown-up fans. We have activities for the little ones too, but we want to add something unique that the kids and their parents can enjoy creating together. Hence, the paper Red Wings players were born.",
+                    "Growing up, I loved paper crafts. There’s nothing more magical than seeing what a little pair of scissors, tape, glue and paper can create. Paper craft projects had brought me so much joy. I have created these paper Red Wings players in the hopes that they will bring the same magic and joy to our fans.",
+                    "The shapes for these paper Red Wings players are intentionally simplified to be simple boxes, making them easier to be put together, and more suitable for children. All the seams are hidden on the backside to allow tape enclosures, but not visible from the front.",
+                    "If you have made these paper Detroit Red Wings players, please share, #paperWings. I would love to see them."
+                  ]
+                },
+                {
+                  "type": "text",
+                  "paragraphs": [
+                    "<br>Links: <a href=\"https://www.nhl.com/redwings/fans/together-detroit\">Detroit Red Wings #TogetherDetroit Page</a>"
+                  ],
+                  "align": "right",
+                  "spaceBefore": -10
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ar-greeting-cards",
+      "title": "Augmented Reality Greeting Cards",
+      "heading": "Augmented Reality Greeting Cards",
+      "thumbnail": "images/1590278938103-etsy-valentine-glamour.jpg",
+      "blocks": [
+        {
+          "type": "gallery",
+          "columns": 3,
+          "crop": 1,
+          "gap": 0,
+          "rowGap": 0,
+          "images": [
+            {
+              "src": "images/1589505596596-5x7-birthday-standing.jpg",
+              "alt": "Happy Birthday card",
+              "width": 1000,
+              "height": 1000
+            },
+            {
+              "src": "images/1589504830903-5x7-standing-f-b-thankyou-standing.jpg",
+              "alt": "Thank You card",
+              "width": 1000,
+              "height": 1000
+            },
+            {
+              "src": "images/1589504778188-5x7-christmas-standing.jpg",
+              "alt": "Merry Christmas card",
+              "width": 1000,
+              "height": 1000
+            },
+            {
+              "src": "images/1589504704900-5x7-holidays-standing.jpg",
+              "alt": "Happy Holidays card",
+              "width": 999,
+              "height": 999
+            },
+            {
+              "src": "images/1589504804596-5x7-standing-iloveu-standing.jpg",
+              "alt": "I Love You card",
+              "width": 999,
+              "height": 999
+            },
+            {
+              "src": "images/1589504749569-5x7-hanukkah-standing.jpg",
+              "alt": "Hanukkah card",
+              "width": 1000,
+              "height": 1000
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "cols": [
+            {
+              "span": 8,
+              "blocks": [
+                {
+                  "type": "text",
+                  "paragraphs": [
+                    "Normally, my husband, Dan and I work on a few personal projects together every year. We love to collaborate. They provide us the free range to explore, to learn, to experiment, to use all of our combined skill sets to create something we can’t do alone, and most of all, to find out what skills we want to pick up for our future projects.",
+                    "Ever since we heard about Augmented Reality, we watched every video we found and read almost everything related to this technology. It was almost an obsession.",
+                    "I must say, this was my favorite personal project that year, not just because I am proud of the end product, but also because of the sparks I see in people’s eyes when they discover the AR dimension hidden in these cards."
+                  ]
+                }
+              ],
+              "offset": 2
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Happy Birthday - What’s inside that Piñatas?",
+          "section": true
+        },
+        {
+          "src": "images/1589504518614-card-birthday.jpg",
+          "alt": "Happy Birthday AR card",
+          "width": 1624,
+          "height": 1133,
+          "type": "image"
+        },
+        {
+          "type": "heading",
+          "text": "Thank You! - What happen when the flowers bloom?",
+          "section": true,
+          "spaceBefore": 114,
+          "spaceBeforeMobile": 34
+        },
+        {
+          "src": "images/1589504909355-card-thankyou.jpg",
+          "alt": "Thank You AR card",
+          "width": 1624,
+          "height": 1133,
+          "type": "image"
+        },
+        {
+          "type": "heading",
+          "text": "I Love U - What secrets will those hearts reveal?",
+          "section": true,
+          "spaceBefore": 114,
+          "spaceBeforeMobile": 34
+        },
+        {
+          "src": "images/1589504953568-card-valentineday.jpg",
+          "alt": "I Love U AR card",
+          "width": 1624,
+          "height": 1133,
+          "type": "image"
+        },
+        {
+          "type": "heading",
+          "text": "Merry Christmas - Who wants to decorate a Christmas tree?",
+          "section": true,
+          "spaceBefore": 114,
+          "spaceBeforeMobile": 34
+        },
+        {
+          "src": "images/1589505027862-card-christmas.jpg",
+          "alt": "Merry Christmas AR card",
+          "width": 1624,
+          "height": 1133,
+          "type": "image"
+        },
+        {
+          "type": "heading",
+          "text": "Happy Hanukkah - Do you know how to play dreidel?",
+          "section": true,
+          "spaceBefore": 114,
+          "spaceBeforeMobile": 34
+        },
+        {
+          "src": "images/1589505065760-card-hanukkah.jpg",
+          "alt": "Happy Hanukkah AR card",
+          "width": 1624,
+          "height": 1133,
+          "type": "image"
+        },
+        {
+          "type": "heading",
+          "text": "Happy Holidays - Does anyone want to decorate a snowman?",
+          "section": true,
+          "spaceBefore": 114,
+          "spaceBeforeMobile": 34
+        },
+        {
+          "src": "images/1589505345578-card-happyholidays.jpg",
+          "alt": "Happy Holidays AR card",
+          "width": 1624,
+          "height": 1133,
+          "type": "image"
+        },
+        {
+          "type": "heading",
+          "text": "Free Augmented Reality Game",
+          "section": true,
+          "spaceBefore": 114,
+          "spaceBeforeMobile": 34
+        },
+        {
+          "type": "row",
+          "cols": [
+            {
+              "span": 6,
+              "blocks": [
+                {
+                  "src": "images/1599250987446-hatgame-promo.jpg",
+                  "alt": "Free AR hat game promo",
+                  "width": 1791,
+                  "height": 1791,
+                  "type": "image"
+                }
+              ],
+              "offset": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "happy-holidays-animation",
+      "title": "Happy Holidays Animation",
+      "heading": "Happy Holidays Animation",
+      "thumbnail": "images/1599185102395-icons-animations-happyholidays.jpg",
+      "blocks": [
+        {
+          "type": "video",
+          "youtubeId": "NKHNhWiqVw0"
+        },
+        {
+          "type": "row",
+          "cols": [
+            {
+              "span": 9,
+              "blocks": [
+                {
+                  "type": "gallery",
+                  "columns": 2,
+                  "crop": 1.5,
+                  "gap": 25,
+                  "rowGap": 25,
+                  "images": [
+                    {
+                      "src": "images/1599342641448-happyholiday-wishes-health.jpg",
+                      "alt": "Holiday wish: Health",
+                      "width": 1920,
+                      "height": 1080
+                    },
+                    {
+                      "src": "images/1599438420569-happyholiday-wishes-peace.jpg",
+                      "alt": "Holiday wish: Peace",
+                      "width": 1920,
+                      "height": 1080
+                    },
+                    {
+                      "src": "images/1599342650688-happyholiday-wishes-joy.jpg",
+                      "alt": "Holiday wish: Joy",
+                      "width": 1920,
+                      "height": 1080
+                    },
+                    {
+                      "src": "images/1599342642328-happyholiday-wishcollection.jpg",
+                      "alt": "Holiday wish collection",
+                      "width": 1920,
+                      "height": 1080
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "span": 3,
+              "blocks": [
+                {
+                  "type": "text",
+                  "paragraphs": [
+                    "Every year, an animation is created to deliver holiday greetings to our fans, colleagues, partners and the world.",
+                    "Last holiday season, we’ve celebrated the holidays with the new Little Caesars Arena as a backdrop. This year, a joyful, whimsical approach seemed appropriate with the characters, our designer, Kyle had created for a wall mural."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ar-filters",
+      "title": "AR Filters",
+      "heading": "AR Filters",
+      "thumbnail": "images/1647987716034-icons-squarearfilters.jpg",
+      "blocks": [
+        {
+          "type": "text",
+          "paragraphs": [
+            "Promotional AR filters for Instagram and Facebook for the Detroit Red Wings."
+          ],
+          "align": "center",
+          "spaceBefore": -10,
+          "spaceAfter": 18,
+          "spaceAfterMobile": 34
+        },
+        {
+          "type": "row",
+          "cols": [
+            {
+              "span": 4,
+              "blocks": [
+                {
+                  "src": "images/1647985217733-arfilter-facetattoo.gif",
+                  "alt": "AR filter: face tattoo",
+                  "width": 400,
+                  "height": 700,
+                  "type": "image"
+                }
+              ]
+            },
+            {
+              "span": 4,
+              "blocks": [
+                {
+                  "src": "images/1647985254340-arfilter-helmet.gif",
+                  "alt": "AR filter: helmet",
+                  "width": 400,
+                  "height": 700,
+                  "type": "image"
+                }
+              ]
+            },
+            {
+              "span": 4,
+              "blocks": [
+                {
+                  "src": "images/1647985302482-arfilter-glasses.gif",
+                  "alt": "AR filter: glasses",
+                  "width": 400,
+                  "height": 700,
+                  "type": "image"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "red-wings-cupid",
+      "title": "Detroit Red Wings Hockey Cupid",
+      "heading": "Red Wings Cupid",
+      "thumbnail": "images/1599101520490-icons-square-drwcupid.jpg",
+      "blocks": [
+        {
+          "type": "video",
+          "youtubeId": "R6ZmeEpXmQc"
+        },
+        {
+          "src": "images/1599413664952-cupid-1500x750.jpg",
+          "alt": "Two versions of the Red Wings cupid",
+          "width": 1500,
+          "height": 750,
+          "type": "image",
+          "float": "left",
+          "crop": 1.7,
+          "floatSpan": 8
+        },
+        {
+          "type": "text",
+          "paragraphs": [
+            "This cupid was created for the 50/50 Kiosk animation for a home game that happened on Valentine’s day in the Little Caesars Arena. This cupid even popped out on the kiss cam that day to spread some love.",
+            "I have created two versions: one fully equipped with Red Wings gears, the other one with only a Red Wings diaper. Do you have a favorite?"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Red Wings Hockey Kid",
+          "section": true
+        },
+        {
+          "src": "images/1599363022365-image-asset.jpeg",
+          "alt": "Red Wings hockey kid illustration",
+          "width": 1500,
+          "height": 675,
+          "type": "image"
+        },
+        {
+          "type": "row",
+          "cols": [
+            {
+              "span": 5,
+              "blocks": [
+                {
+                  "src": "images/1599412129148-img-0236.jpg",
+                  "alt": "Kids Day social graphic",
+                  "width": 750,
+                  "height": 1000,
+                  "type": "image"
+                }
+              ]
+            },
+            {
+              "span": 5,
+              "blocks": [
+                {
+                  "src": "images/1599411873589-1260-vl-kidsclubactivitysheet-mesp-09-2019.jpg",
+                  "alt": "Kids Club activity sheet",
+                  "width": 2500,
+                  "height": 3125,
+                  "type": "image"
+                }
+              ]
+            },
+            {
+              "span": 2,
+              "blocks": [
+                {
+                  "type": "text",
+                  "paragraphs": [
+                    "Because the cupid was so well received, I went on to create the hockey kid illustrations above. They have been used for coloring pages and Kids Day social graphics."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sketchbook",
+      "title": "Marker Illustrations",
+      "heading": "Marker Illustrations",
+      "thumbnail": "images/1599101571397-icons-illustrations-markerdooldle-02.jpg",
+      "blocks": [
+        {
+          "type": "gallery",
+          "columns": 2,
+          "crop": 1,
+          "gap": 20,
+          "rowGap": 20,
+          "images": [
+            {
+              "src": "images/1620058245825-sketch-01.jpg",
+              "alt": "Marker illustration 1",
+              "width": 1080,
+              "height": 1080
+            },
+            {
+              "src": "images/1620058245261-sketch-02.jpg",
+              "alt": "Marker illustration 2",
+              "width": 1080,
+              "height": 1080
+            },
+            {
+              "src": "images/1620058246769-sketch-03.jpg",
+              "alt": "Marker illustration 3",
+              "width": 1080,
+              "height": 1080
+            },
+            {
+              "src": "images/1620058247543-sketch-04.jpg",
+              "alt": "Marker illustration 4",
+              "width": 1080,
+              "height": 1080
+            },
+            {
+              "src": "images/1620058248597-sketch-05.jpg",
+              "alt": "Marker illustration 5",
+              "width": 1080,
+              "height": 1080
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "spiritofdetroit",
+      "title": "Spirit of Detroit Illustration",
+      "heading": "Spirit of Detroit Illustration",
+      "thumbnail": "images/1599101601398-icons-square-spiritofdetroit.jpg",
+      "blocks": [
+        {
+          "src": "images/1599272538912-spiritofdetroit-1500x750.jpg",
+          "alt": "Spirit of Detroit illustration",
+          "width": 1500,
+          "height": 750,
+          "type": "image"
+        },
+        {
+          "type": "row",
+          "cols": [
+            {
+              "span": 10,
+              "blocks": [
+                {
+                  "type": "text",
+                  "paragraphs": [
+                    "An illustration created for the Detroit Red Wings Foundation’s Red Wings for Reading Program."
+                  ],
+                  "align": "center"
+                }
+              ],
+              "offset": 1
+            }
+          ]
+        },
+        {
+          "src": "images/1645764846157-red-wings-for-reading-homepage.jpeg",
+          "alt": "Red Wings for Reading homepage",
+          "width": 1000,
+          "height": 646,
+          "maxWidth": 1000,
+          "type": "image"
+        },
+        {
+          "type": "row",
+          "cols": [
+            {
+              "span": 7,
+              "blocks": [
+                {
+                  "src": "images/1589503441854-7310-vl-rwfr-19-20-certificate-11062019.jpg",
+                  "alt": "Completion certificate",
+                  "width": 2500,
+                  "height": 1944,
+                  "caption": "Completion Certificate",
+                  "type": "image"
+                }
+              ]
+            },
+            {
+              "span": 5,
+              "blocks": [
+                {
+                  "src": "images/1589503433166-7310-vl-drfr-readinglog.jpg",
+                  "alt": "Reading log",
+                  "width": 612,
+                  "height": 792,
+                  "caption": "Reading Log",
+                  "type": "image"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
